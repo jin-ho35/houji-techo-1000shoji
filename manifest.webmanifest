@@ -1,0 +1,12 @@
+{
+  "name": "法事手帳 — 命日と法要の管理",
+  "short_name": "法事手帳",
+  "description": "故人の命日と年忌法要を管理するアプリ",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f0",
+  "theme_color": "#29483f",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
