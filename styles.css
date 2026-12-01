@@ -3,3 +3,26 @@
 @media(max-width:640px){.topbar{height:64px;padding:0 17px}.main-content{padding:24px 15px 105px}.page-heading{margin-bottom:19px}.page-heading h1{font-size:25px}.summary-strip{gap:7px}.summary-card{padding:12px 11px}.summary-card strong{font-size:21px}.summary-card em{display:block;margin-left:0}.toolbar{flex-wrap:wrap}.toolbar select{flex:1}.person-card{padding:13px;gap:10px}.avatar{width:39px;height:39px}.person-name{font-size:15px}.next-tag{font-size:10px;padding:5px 7px}.form-grid{grid-template-columns:1fr}.form-grid .full{grid-column:auto}.panel{padding:17px}.detail-top{display:block}.detail-actions{margin-top:12px}.day-cell{min-height:60px;padding:5px 3px}.day-number{width:24px;height:24px}.day-label{font-size:0}.dots{margin:5px 0 0 2px}.legend{gap:12px;font-size:11px}.event-note{display:none}.calendar-head h2{font-size:19px}}
 
 .people-collapsible{padding:17px 18px}.people-collapsible>summary{cursor:pointer;list-style:none;margin:0;display:flex;align-items:center;justify-content:space-between}.people-collapsible>summary::-webkit-details-marker{display:none}.people-collapsible>summary::after{content:"＋";color:var(--green);font-size:20px;font-weight:400}.people-collapsible[open]>summary::after{content:"−"}.people-collapsible[open]>summary{margin-bottom:14px}.people-collapsible .card-list{margin:0}
+.era-settings > summary {
+  cursor: pointer;
+  list-style: none;
+  margin-bottom: 0;
+}
+
+.era-settings > summary::-webkit-details-marker {
+  display: none;
+}
+
+.era-settings > summary::after {
+  content: "＋";
+  float: right;
+  color: var(--green);
+}
+
+.era-settings[open] > summary::after {
+  content: "−";
+}
+
+.era-settings[open] > summary {
+  margin-bottom: 14px;
+}
